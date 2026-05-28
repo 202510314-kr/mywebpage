@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>조은준 | Portfolio</title>
+    <style>
+        /* 전체 배경: 화사하고 미래지향적인 라이트 그라데이션 */
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #2d3748;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* 메인 프로필 카드 (글래스모피즘 스타일) */
+        .profile-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            padding: 40px;
+            border-radius: 24px;
+            width: 100%;
+            max-width: 480px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06), 0 5px 15px rgba(0, 0, 0, 0.04);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        /* 프로필 아바타 영역 (그라데이션 원) */
+        .avatar {
+            width: 110px;
+            height: 110px;
+            background: linear-gradient(135deg, #00f0ff, #ff007f);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.2rem;
+            color: white;
+            font-weight: bold;
+            box-shadow: 0 8px 20px rgba(0, 240, 255, 0.3);
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin: 0 0 5px 0;
+            font-size: 2rem;
+            color: #1a202c;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            font-size: 1rem;
+            color: #3182ce;
+            font-weight: 600;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* 구분선 */
+        hr {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, rgba(0,0,0,0), rgba(0,0,0,0.1), rgba(0,0,0,0));
+            margin: 20px 0;
+        }
+
+        /* 자기소개 정보 그리드 */
+        .info-grid {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .info-label {
+            width: 80px;
+            font-weight: bold;
+            color: #718096;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .info-value {
+            color: #4a5568;
+            font-size: 0.95rem;
+            flex: 1;
+        }
+
+        /* 태그 스타일 (기술/관심사) */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 5px;
+        }
+
+        .tag {
+            background: #edf2f7;
+            color: #4a5568;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .tag:hover {
+            background: #3182ce;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* 인터랙티브 버튼 */
+        .action-btn {
+            background: #1a202c;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .action-btn:hover {
+            background: #3182ce;
+            box-shadow: 0 6px 20px rgba(49, 130, 206, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* 모달/메시지 팝업 스타일 */
+        #secret-message {
+            margin-top: 15px;
+            padding: 12px;
+            background: #ebf8ff;
+            border-left: 4px solid #3182ce;
+            border-radius: 0 8px 8px 0;
+            color: #2b6cb0;
+            font-size: 0.9rem;
+            text-align: left;
+            display: none;
+            animation: slideDown 0.4s ease-out;
+        }
+
+        /* 애니메이션 효과 */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="avatar">EJ</div>
+        
+        <h1>조은준</h1>
+        <div class="tagline">Creative Developer / Explorer</div>
+        
+        <hr>
+
+        <div class="info-grid">
+            <div class="info-item">
+                <div class="info-label">About</div>
+                <div class="info-value">새로운 도전을 즐기며, 아이디어를 코드로 구현하는 것을 좋아하는 조은준입니다.</div>
+            </div>
+            
+            <div class="info-item">
+                <div class="info-label">Tech Stack</div>
+                <div class="info-value">
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">VS Code</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-label">Interests</div>
+                <div class="info-value">
+                    <div class="tags">
+                        <span class="tag">🎮 게임 개발</span>
+                        <span class="tag">💻 웹 디자인</span>
+                        <span class="tag">⚡ 인터랙티브 UI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="action-btn" id="helloBtn">은준에게 인사 건네기</button>
+        
+        <div id="secret-message">
+            🚀 <strong>안녕하세요! 방문해 주셔서 감사합니다.</strong><br>
+            현재 웹 기술을 활용한 재미있는 프로젝트들을 탐구하고 있습니다. 저와 함께 멋진 아이디어를 현실로 만들어봐요!
+        </div>
+    </div>
+
+<script>
+    // 버튼 클릭 시 메시지를 토글(열고 닫기)하는 자바스크립트
+    document.addEventListener('DOMContentLoaded', () => {
+        const button = document.getElementById('helloBtn');
+        const message = document.getElementById('secret-message');
+
+        button.addEventListener('click', () => {
+            if (message.style.display === 'block') {
+                message.style.display = 'none';
+                button.innerText = '은준에게 인사 건네기';
+            } else {
+                message.style.display = 'block';
+                button.innerText = '메시지 접기';
+            }
+        });
+    });
+</script>
+</body>
+</html>
